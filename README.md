@@ -12,6 +12,7 @@
 | `icon-192.png`, `icon-512.png` | 안드로이드 홈 화면 아이콘 |
 | `icon-180.png` | 아이폰 홈 화면 아이콘 |
 | `icon-maskable-512.png` | 안드로이드 적응형 아이콘 |
+| `privacy.html` | 개인정보처리방침 (Play 스토어 등록용 공개 주소) |
 
 ## GitHub에 올리는 순서
 
