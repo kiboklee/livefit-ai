@@ -1,8 +1,8 @@
-/* 라이브핏 AI · 첫 판매 스튜디오 — 오프라인 캐시 서비스 워커
+/* 라이브핏 AI 코칭 — 오프라인 캐시 서비스 워커
    화면(index.html)은 늘 새로 받아 오고, 아이콘·매니페스트는 캐시에서 먼저 씁니다.
    인터넷이 끊겨도 앱이 열리도록 index.html을 캐시본으로 대신 보여 줍니다. */
-const CACHE = 'livefit-ai-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png', './privacy.html'];
+const CACHE = 'livefit-ai-v3';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png', './privacy.html', './terms.html'];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(

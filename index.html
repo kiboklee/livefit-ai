@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>라이브핏 AI · 첫 판매 스튜디오</title>
+<title>라이브핏 AI 코칭</title>
 
 <!-- ===== 웹/PWA (홈 화면에 추가) ===== -->
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0F4A5C">
 <meta name="theme-color" content="#0B2027" media="(prefers-color-scheme: dark)">
-<meta name="description" content="라이브핏 AI · 첫 판매 스튜디오 — 방송 스튜디오처럼 쓰는 첫 판매 준비 노트. 콘텐츠 한 편을 정하고, 대본을 쓰고, 판매 기록까지 남깁니다.">
+<meta name="description" content="라이브핏 AI 코칭 — 방송 스튜디오처럼 쓰는 첫 판매 준비 노트. 콘텐츠 한 편을 정하고, 대본을 쓰고, 판매 기록까지 남깁니다.">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="라이브핏 AI">
+<meta name="apple-mobile-web-app-title" content="라이브핏 AI 코칭">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <style>
 /* ============================================================
-   라이브핏 AI · 첫 판매 스튜디오
+   라이브핏 AI 코칭
    작은 방송 스튜디오 + 종이 노트
    ============================================================ */
 :root{
@@ -571,6 +571,19 @@ p{margin:0}
 .tab[aria-current="true"]{color:var(--accent);background:var(--accent-wash)}
 .tab[aria-current="true"] .tnum{background:var(--accent-bg);color:var(--on-accent);border-color:transparent}
 
+/* ---------- 하단 저작권·약관 ---------- */
+.app-foot{
+  margin-top:10px;padding:18px 2px 6px;
+  border-top:1px solid var(--line-soft);
+  text-align:center;color:var(--muted);
+  font-size:12.5px;line-height:1.7;
+}
+.app-foot .foot-links a{
+  color:var(--ink-soft);
+  text-decoration:underline;text-underline-offset:2px;
+}
+.app-foot .foot-copy{margin-top:6px;letter-spacing:.01em}
+
 /* ---------- 시트 / 확인 ---------- */
 .overlay{
   position:fixed;inset:0;z-index:80;
@@ -658,7 +671,7 @@ p{margin:0}
           <path d="M12 17.8v3.6"/>
         </svg>
       </span>
-      <span class="brand-txt"><b>라이브핏 AI</b><i>첫 판매 스튜디오</i></span>
+      <span class="brand-txt"><b>라이브핏 AI 코칭</b><i>첫 판매 스튜디오</i></span>
     </div>
     <div class="top-actions">
       <span class="onair" id="onair" hidden><span class="dot"></span>ON AIR</span>
@@ -728,7 +741,7 @@ p{margin:0}
 
       <p class="quote">“AI는 초안, 값과 사실은 내가.”</p>
       <p class="source">『라이브핏 AI로 준비하는 나의 첫 판매』 실습 5단계</p>
-      <p class="source" style="margin-top:10px"><a href="privacy.html" style="color:inherit;text-decoration:underline">개인정보처리방침</a> · 적은 내용은 이 기기 안에만 저장됩니다</p>
+      <p class="source" style="margin-top:10px">적은 내용은 이 기기 안에만 저장됩니다</p>
     </section>
 
     <!-- ================= 1단계 ================= -->
@@ -873,6 +886,11 @@ p{margin:0}
 
       <div id="recList"></div>
     </section>
+
+    <footer class="app-foot">
+      <p class="foot-links"><a href="terms.html">이용약관</a><span aria-hidden="true"> · </span><a href="privacy.html">개인정보처리방침</a></p>
+      <p class="foot-copy">© 2026 이기복 · All Rights Reserved</p>
+    </footer>
 
   </main>
 
